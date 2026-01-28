@@ -1,0 +1,7 @@
+# Ignore the compiled binary
+file-janitor
+file-janitor.exe
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
